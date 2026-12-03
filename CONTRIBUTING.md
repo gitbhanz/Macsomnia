@@ -42,7 +42,7 @@ authorization tests; they do not exercise physical Touch ID or Secure Enclave
 enrollment.
 
 Use a physical Mac with a Secure Enclave for the manual checks in the
-[README](README.md#manual-verification). State which checks you completed and
+[user guide](docs/USAGE.md#manual-verification). State which checks you completed and
 which remain untested. Do not use `sudo` to run the test suite or build script.
 
 ## Source layout
