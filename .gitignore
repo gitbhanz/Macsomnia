@@ -1,0 +1,29 @@
+.build/
+dist/
+.DS_Store
+.swiftpm/
+__pycache__/
+*.py[cod]
+
+# Local history and scan records are not part of the public source release.
+/MIGRATION.md
+/VERIFICATION.md
+/SECURITY-HARDENING.md
+/security/
+/OPEN-SOURCE-PREP.md
+
+# Local editor, agent, credential, and signing files.
+.idea/
+.vscode/
+.codex/
+.agents/
+*.xcuserstate
+xcuserdata/
+.env
+.env.*
+!.env.example
+*.p12
+*.p8
+*.keychain-db
+*.mobileprovision
+*.provisionprofile

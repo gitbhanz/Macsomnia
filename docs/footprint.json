@@ -1,0 +1,21 @@
+{
+  "recorded_at_utc": "2026-12-03T17:20:12.534234+00:00",
+  "app_version": "1.2.5",
+  "architecture": "arm64",
+  "macos_version": "27.0",
+  "processor": "Apple M1",
+  "app_logical_bytes": 1413121,
+  "app_allocated_bytes": 1421312,
+  "app_executable_sha256": "19502524541d09f89f4856cdb8e25e463c31a8e432742a331eb15301c1f30556",
+  "duration_seconds": 30.017,
+  "samples": 31,
+  "app_rss_bytes": {
+    "median": 57769984,
+    "minimum": 52690944,
+    "maximum": 65781760
+  },
+  "app_cpu_percent_one_core": 0.866,
+  "scope": "App process only; RSS includes shared pages. Helper memory is not included.",
+  "method": "One ps RSS sample per second; CPU is cumulative process CPU time delta / elapsed wall time.",
+  "limitations": "Single-machine observation, not a cross-device benchmark or peak-memory bound. Relaunch after rebuilding before measurement."
+}
